@@ -4,7 +4,7 @@
 
 A slim wireless split keyboard with 42 low-profile, hot-swap keys and an 8 mm 3D-printed case.
 
-**Status (December 2026): the design is finished and ready for the first sample order. No samples have been built yet.** All pictures on this page are renders of the design files. The keycaps are illustrative.
+**Status (December 2026): the design is finished and ready for the first sample order. No samples have been ordered or built yet.** All pictures on this page are renders of the design files. The keycaps are illustrative.
 
 ## Overview
 
