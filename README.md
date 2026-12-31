@@ -22,7 +22,7 @@ A slim wireless split keyboard with 42 low-profile, hot-swap keys and an 8 mm 3D
 
 - [x] Schematic and PCB layout (KiCad), design rule check without errors
 - [x] USB-C module, switch plate and 3D-printed case designed
-- [x] Production files for PCB and PCBA prepared for JLCPCB
+- [x] Production files for PCB and PCBA prepared
 - [ ] Order the first samples
 - [ ] Assemble and test: power-on, charging, Bluetooth, case fit
 - [ ] Fix what the tests show
